@@ -29,6 +29,6 @@ A responsive and interactive Calculator Web Application developed using HTML, CS
 ```bash
 calculator/
 │
-├── cal.html
+├── index.html
 ├── cal.css
 └── cal.js
